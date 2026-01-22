@@ -1,0 +1,11 @@
+x64/
+*.exe
+*.pdb
+*.ilk
+
+*.vcxproj.user
+.vs/
+
+
+Thumbs.db
+.DS_Store
